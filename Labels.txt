@@ -410,6 +410,7 @@ globusconnectpersonal
 glpiagent
 glyphs3
 gns3
+godot
 goland
 golang
 googleadseditor
@@ -495,7 +496,9 @@ iterm2
 itsycal
 izotopeproductportal
 jabradirect
+jamf-cli
 jamfcheck
+jamfcli
 jamfconnect
 jamfconnectconfiguration
 jamfconnectlaunchagent
@@ -1028,6 +1031,7 @@ teamviewerhostcustom
 teamviewerqs
 teamviewerqscustom
 teamwire
+techsmithaudiate
 techsmithcapture
 teladocproviderinstaller
 telegram
